@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Full Name – Biodata</title>
+<meta name="description" content="Biodata of Your Full Name: personal information, education, skills and contact.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!--
+  HOW TO EDIT
+  1. Replace every placeholder text (Your Full Name, Father’s name, etc.) with your own details.
+  2. Put your photo in the same folder and name it photo.jpg. Without it, your initials are shown.
+  3. Change the initials inside <span aria-hidden="true">YN</span>.
+  4. Delete any row or list item you do not need.
+-->
+<style>
+  :root{
+    --bg:#eef3ee; --ink:#14211b; --muted:#55645c; --line:#cfdad2;
+    --accent:#0a5c43; --disc:#0a5c43; --red:#e0314b;
+    color-scheme: light dark;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#0f1a15; --ink:#e8f0ea; --muted:#9bb0a4; --line:#26392e; --accent:#5fd0a2; }
+  }
+  *{ box-sizing:border-box; }
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font:400 1.0625rem/1.65 "Hind Siliguri","Noto Sans Bengali","Nirmala UI",system-ui,sans-serif;
+  }
+  .wrap{ max-width:46rem; margin:0 auto; padding:clamp(1.5rem,6vw,4rem) 1.25rem 4rem; }
+
+  .hero{ display:grid; grid-template-columns:1fr auto; gap:2rem; align-items:center; }
+  h1{ font-size:clamp(2.4rem,8vw,3.9rem); line-height:1.05; letter-spacing:-.025em; font-weight:700; margin:0 0 .6rem; }
+  .role{ font-size:1.2rem; font-weight:600; color:var(--accent); margin:0 0 1rem; }
+  .lead{ max-width:34rem; margin:0; color:var(--muted); }
+
+  .disc{
+    position:relative; width:10.5rem; aspect-ratio:1; border-radius:50%;
+    background:var(--disc); color:#fff; display:grid; place-items:center;
+    font-size:3rem; font-weight:700; letter-spacing:.02em;
+  }
+  .disc img{
+    position:absolute; inset:.4rem; width:calc(100% - .8rem); height:calc(100% - .8rem);
+    border-radius:50%; object-fit:cover;
+  }
+  .disc::after{
+    content:""; position:absolute; top:.2rem; right:-.1rem; width:2rem; height:2rem;
+    border-radius:50%; background:var(--red); border:.3rem solid var(--bg);
+  }
+
+  section{ margin-top:3rem; }
+  h2{ font-size:1.3rem; font-weight:700; margin:0 0 .6rem; padding-bottom:.6rem; border-bottom:2px solid var(--ink); }
+
+  dl.rows{ margin:0; display:grid; grid-template-columns:minmax(8rem,12rem) 1fr; }
+  dl.rows dt, dl.rows dd{ margin:0; padding:.6rem 0; border-bottom:1px solid var(--line); }
+  dl.rows dt{ color:var(--muted); }
+  dl.rows dd{ font-weight:500; }
+
+  .edu{ list-style:none; margin:0; padding:0; }
+  .edu li{ display:grid; grid-template-columns:minmax(6.5rem,9rem) 1fr; gap:1rem; padding:.8rem 0; border-bottom:1px solid var(--line); }
+  .edu .yr{ color:var(--muted); }
+  .edu strong{ display:block; font-weight:700; }
+
+  .chips{ list-style:none; margin:1rem 0 0; padding:0; display:flex; flex-wrap:wrap; gap:.5rem; }
+  .chips li{ border:1.5px solid var(--ink); border-radius:99px; padding:.15rem .9rem; }
+
+  a{ color:var(--accent); text-underline-offset:.2em; }
+  a:focus-visible{ outline:3px solid var(--red); outline-offset:3px; border-radius:2px; }
+
+  @media (max-width:560px){
+    .hero{ grid-template-columns:1fr; gap:1.5rem; }
+    .disc{ order:-1; width:8.5rem; font-size:2.4rem; }
+    dl.rows{ grid-template-columns:1fr; }
+    dl.rows dt{ border:0; padding-bottom:0; }
+    dl.rows dd{ padding-top:.1rem; }
+    .edu li{ grid-template-columns:1fr; gap:.1rem; }
+  }
+  @media print{
+    :root{ --bg:#fff; --ink:#000; --muted:#333; --accent:#000; --line:#bbb; }
+    .disc{ -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+    section{ break-inside:avoid; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div>
+      <h1>Your Full Name</h1>
+      <p class="role">Your degree or profession</p>
+      <p class="lead">Write two or three lines about yourself here: what you study or do, and what you are looking for.</p>
+    </div>
+    <div class="disc">
+      <span aria-hidden="true">YN</span>
+      <img src="photo.jpg" alt="Photo of Your Full Name" onerror="this.remove()">
+    </div>
+  </header>
+
+  <main>
+    <section aria-labelledby="personal">
+      <h2 id="personal">Personal information</h2>
+      <dl class="rows">
+        <dt>Full name</dt><dd>Your Full Name</dd>
+        <dt>Father’s name</dt><dd>Father’s name</dd>
+        <dt>Mother’s name</dt><dd>Mother’s name</dd>
+        <dt>Date of birth</dt><dd>DD Month YYYY</dd>
+        <dt>Gender</dt><dd>Male / Female</dd>
+        <dt>Religion</dt><dd>Your religion</dd>
+        <dt>Nationality</dt><dd>Bangladeshi</dd>
+        <dt>Blood group</dt><dd>O+</dd>
+        <dt>Marital status</dt><dd>Unmarried</dd>
+        <dt>Home district</dt><dd>Your district</dd>
+      </dl>
+    </section>
+
+    <section aria-labelledby="education">
+      <h2 id="education">Education</h2>
+      <ul class="edu">
+        <li><span class="yr">2024 – present</span><div><strong>Your degree or programme</strong>University or college name</div></li>
+        <li><span class="yr">2023</span><div><strong>HSC</strong>College name, Board. GPA 5.00</div></li>
+        <li><span class="yr">2021</span><div><strong>SSC</strong>School name, Board. GPA 5.00</div></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="skills">
+      <h2 id="skills">Skills</h2>
+      <ul class="chips">
+        <li>Microsoft Office</li>
+        <li>English communication</li>
+        <li>Typing</li>
+        <li>Your skill</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="contact">
+      <h2 id="contact">Contact</h2>
+      <dl class="rows">
+        <dt>Email</dt><dd><a href="mailto:you@example.com">you@example.com</a></dd>
+        <dt>Phone</dt><dd><a href="tel:+8801000000000">+880 1000 000000</a></dd>
+        <dt>Location</dt><dd>City, Bangladesh</dd>
+      </dl>
+    </section>
+  </main>
+
+</div>
+</body>
+</html>
